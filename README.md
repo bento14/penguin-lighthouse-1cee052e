@@ -11,13 +11,14 @@ Entry for the make.fun bounty
 
 ## The joke
 
-The lighthouse is tiny, but the penguin is tinier. Balanced on tiptoe
-on a stack of three thick books, one foot kicked up for balance, it
-turns the lamp's brass crank with one flipper and refuses to put down
-its steaming mug of cocoa with the other — nightcap drooping, scarf
-flying, eyelids heavy. The lamp it keeps lit throws one warm beam
-across the night sea to two sleepy sailboats whose sails droop like
-closed eyelids. One image only: no text, no caption, no collage.
+The lighthouse is so tiny that the penguin barely fits inside it.
+Squeezed into the glass lamp room, belly pressed to the glass,
+nightcap drooping and eyelids heavy, it holds the glowing bulb up
+in one flipper so the warm beam streams across the night sea to two
+large sleepy sailboats whose sails carry closed eyelids — and
+refuses to put down its steaming mug of cocoa with the other.
+On this shift, the penguin is not beside the lamp. The penguin is
+the lamp. One image only: no text, no caption, no collage.
 
 ## How it runs
 
